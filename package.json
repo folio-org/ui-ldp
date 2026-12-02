@@ -229,6 +229,25 @@
         "visible": true
       },
       {
+        "permissionName": "ui-ldp.info.view",
+        "displayName": "Reporting: see administrative information",
+        "subPermissions": [
+          "ldp.version.read",
+          "ldp.updates.read",
+          "ldp.processes.read"
+        ],
+        "visible": true
+      },
+      {
+        "permissionName": "ui-ldp.logs.view",
+        "displayName": "Reporting: see logs",
+        "subPermissions": [
+          "ui-ldp.info.view",
+          "ldp.log.get"
+        ],
+        "visible": true
+      },
+      {
         "permissionName": "ui-ldp.all.view",
         "replaces": [
           "ui-ldp.all"
