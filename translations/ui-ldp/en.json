@@ -150,7 +150,15 @@
   "permission.settings.record-limits": "Settings (Reporting): Can modify default record limits",
   "permission.settings.table-availability": "Settings (Reporting): Can select which tables are available to search",
   "permission.settings.dbinfo": "Settings (Reporting): Can modify Reporting database connection details",
-  "permission.settings.sqconfig": "Settings (Reporting): Can modify saved-query configuration details",
+  "permission.settings.tqrepos": "Settings (Reporting): Can modify templated-query repos configuration",
+  "permission.query-builder.view": "Reporting: Use query builder",
+  "permission.run-report.view": "Reporting: Run pre-built reports",
+  "permission.user.view": "Reporting: All user permissions (not admin)",
+  "permission.info.view": "Reporting: see administrative information",
+  "permission.logs.view": "Reporting: see administrative information including logs",
+  "permission.all.view": "Reporting: All permissions",
 
   "SENTINEL": ""
 }
+
+
