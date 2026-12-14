@@ -240,7 +240,7 @@
       },
       {
         "permissionName": "ui-ldp.logs.view",
-        "displayName": "Reporting: see logs",
+        "displayName": "Reporting: see administrative information including logs",
         "subPermissions": [
           "ui-ldp.info.view",
           "ldp.log.get"
